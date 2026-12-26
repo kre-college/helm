@@ -15,6 +15,7 @@ spec:
       labels:
         app: {{ .Release.Name }}
     spec:
+      terminationGracePeriodSeconds: 35
       {{- if .Values.deployment.initContainers }}
       initContainers:
         {{- if and .Values.pgDeployment .Values.pgService }}
@@ -58,6 +59,10 @@ spec:
               port: {{ .Values.deployment.container.containerPort }}
             periodSeconds: 5
           {{- end}}
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sleep", "5"]
           volumeMounts:
             - name: config-volume
               mountPath: /config/
