@@ -67,6 +67,16 @@ entries:
   lms:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-26T10:47:45.674231413+02:00"
+    description: A Helm chart for Kubernetes
+    digest: 021487a7eb095bcd0cf852b05eec666e4069d16abd38a8cfccaf00ad39c110ad
+    name: lms
+    type: application
+    urls:
+    - https://kre-college.github.io/helm/docs/lms-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-10-28T17:31:47.612635088+02:00"
     description: A Helm chart for Kubernetes
     digest: 70f26415b930e186cd47b592bc8277a1d43beacd9b4cc9680a2c3e76f08bcccd
@@ -179,4 +189,4 @@ entries:
     urls:
     - https://kre-college.github.io/helm/docs/zookeeper-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-28T17:31:47.612119486+02:00"
+generated: "2026-12-26T10:47:45.655252004+02:00"
